@@ -25,3 +25,7 @@ python3 -m http.server 8765
 ```
 
 Then visit `http://localhost:8765`.
+
+## License
+
+© 2026 Nithin Pathikonda. All rights reserved. You're welcome to play the game for free and to share videos of it. Changing it, republishing it or reusing its code needs written permission: see [LICENSE](LICENSE).
